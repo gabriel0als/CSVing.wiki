@@ -1,3 +1,2 @@
 # Sumário
-***
 - [[Visão geral]]
