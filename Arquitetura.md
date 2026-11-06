@@ -22,4 +22,4 @@ Portanto, ao final do processo, o cliente recebe o veículo após os procediment
 
 Já o sistema recebe os arquivos CSV processados, separados entre registros válidos e rejeitados, além de um relatório detalhando as inconsistências encontradas e as alterações realizadas.
 
-<img width="756" height="482" alt="image" src="https://github.com/user-attachments/assets/dac468a1-fed3-4822-90af-9d4b4c87bb07" />
+<img width="1396" height="1127" alt="image" src="https://github.com/user-attachments/assets/a7bff1bb-9faf-47a4-9d09-68eb5de5228b" />
