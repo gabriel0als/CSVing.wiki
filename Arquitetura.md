@@ -22,5 +22,6 @@ Portanto, ao final do processo, o cliente recebe o veículo após os procediment
 
 Já o sistema recebe os arquivos CSV processados, separados entre registros válidos e rejeitados, além de um relatório detalhando as inconsistências encontradas e as alterações realizadas.
 
-<img width="756" height="482" alt="fluxograma csving" src="https://github.com/user-attachments/assets/92360ebe-766a-4525-a83d-3edf126f1d8d" />
+<img width="626" height="399" alt="fluxograma_CSVing" src="https://github.com/user-attachments/assets/151577a0-125f-4e90-bade-73cd33186b3f" />
+
 
