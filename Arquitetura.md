@@ -24,6 +24,6 @@ Já o sistema recebe os arquivos CSV processados, separados entre registros vál
 
 ## Fluxograma
 
-<img width="626" height="399" alt="fluxograma_CSVing" src="https://github.com/user-attachments/assets/151577a0-125f-4e90-bade-73cd33186b3f" />
+<img width="751" height="479" alt="fluxograma_CSVing" src="https://github.com/user-attachments/assets/151577a0-125f-4e90-bade-73cd33186b3f" />
 
 [[Voltar | Home]]
