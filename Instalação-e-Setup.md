@@ -49,14 +49,14 @@ Esse comando criará o arquivo composer.json, responsável por armazenar as conf
 ## Instalando o CSVing
 
 Abra o arquivo composer.json criado anteriormente e adicione a seguinte configuração:
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/gabriel0als/CSVing"
-        }
-    ]
-}
+{  
+    "repositories": [  
+        {  
+            "type": "vcs",  
+            "url": "https://github.com/gabriel0als/CSVing"  
+        }  
+    ]  
+}  
 
 Após salvar o arquivo, execute o comando:  
 composer require gabriel0als/csving:dev-main
