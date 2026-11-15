@@ -43,12 +43,13 @@ Se os comandos retornarem as versões instaladas, o ambiente está preparado. Ca
 
 Primeiramente, entre na pasta do projeto que utilizará o CSVing.
 Abra o terminal e execute:  
-composer init  
+```composer init```
 Esse comando criará o arquivo composer.json, responsável por armazenar as configurações e dependências do projeto.
 
 ## Instalando o CSVing
 
 Abra o arquivo composer.json criado anteriormente e adicione a seguinte configuração:
+```
 {  
     "repositories": [  
         {  
@@ -56,14 +57,15 @@ Abra o arquivo composer.json criado anteriormente e adicione a seguinte configur
             "url": "https://github.com/gabriel0als/CSVing"  
         }  
     ]  
-}  
+}
+```
 
-Após salvar o arquivo, execute o comando:  
-composer require gabriel0als/csving:dev-main
+Após salvar o arquivo, execute o comando:
+```composer require gabriel0als/csving:dev-main```
 
-Pronto! O Composer baixará o framework e disponibilizará suas classes dentro da pasta vendor/.
+Pronto! O Composer baixará o framework e disponibilizará suas classes dentro da pasta ```vendor/```.
 
-O Composer também criará ou atualizará o arquivo composer.lock, que registra as versões das dependências instaladas.
+O Composer também criará ou atualizará o arquivo **composer.lock**, que registra as versões das dependências instaladas.
 
 ## Preparando o projeto para utilizar o CSVing
 
@@ -81,9 +83,9 @@ Entre as configurações disponíveis estão opções de delimitadores, tratamen
 
 Com os procedimentos anteriores concluídos, o CSVing estará instalado e integrado ao ambiente PHP, estando pronto para ser utilizado.
 
-Para aprender a instanciar as classes, fornecer configurações e executar o processamento de um arquivo CSV, consulte a próxima página:
+Para aprender a instanciar as classes, fornecer configurações e executar o processamento de um arquivo CSV, consulte a página:
 
-[4 - Tutorial Prático: Meu Primeiro Projeto](https://github.com/gabriel0als/CSVing/wiki/Instala%C3%A7%C3%A3o-e-Setup/4---Tutorial-Pratico)
+[Tutorial Prático](https://github.com/gabriel0als/CSVing/wiki/Instala%C3%A7%C3%A3o-e-Setup/Tutorial-Pratico)
 
 Nela será apresentado um exemplo de utilização do CSVing, demonstrando seu funcionamento e as principais etapas de processamento de um arquivo.
 
