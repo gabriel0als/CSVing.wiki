@@ -3,7 +3,6 @@
 Este guia apresenta os requisitos necessários e o passo a passo para instalar e começar a utilizar o CSVing em um projeto PHP.
 
 
----
 
 ## Pré-requisitos
 
@@ -15,7 +14,6 @@ Antes de instalar o CSVing, certifique-se de que seu ambiente possui os seguinte
 | **Composer** | Gerenciador de dependências do PHP, responsável por instalar o framework e carregar suas classes automaticamente. | [Download](https://getcomposer.org/download/) |
 | **Git** *(opcional)* | Ferramenta de controle de versão. Não é obrigatória para a instalação convencional, pois o Composer consegue baixar o pacote diretamente do GitHub utilizando arquivos compactados. | [Download](https://git-scm.com/downloads) |
 
----
 
 ## Verificação do Ambiente
 
@@ -41,7 +39,6 @@ git --version
 
 Se os comandos retornarem as versões instaladas, o ambiente está preparado. Caso algum comando não seja reconhecido, é possível que a ferramenta não tenha sido instalada corretamente.
 
----
 
 ## Inicializando o projeto PHP
 
