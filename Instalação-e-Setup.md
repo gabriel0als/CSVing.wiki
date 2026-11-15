@@ -24,8 +24,8 @@ Após instalar os programas, abra o terminal e execute os seguintes comandos par
 php -v   
 composer -v
 
-
 Caso tenha instalado o Git, também pode verificar sua versão:  
 git –version
 
+## Inicializando o projeto PHP
 
