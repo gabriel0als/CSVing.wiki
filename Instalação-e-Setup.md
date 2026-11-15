@@ -61,6 +61,28 @@ Abra o arquivo composer.json criado anteriormente e adicione a seguinte configur
 Após salvar o arquivo, execute o comando:  
 composer require gabriel0als/csving:dev-main
 
+## Preparando o projeto para utilizar o CSVing
+
+Após a instalação, o framework estará disponível para ser utilizado no projeto.
+
+Para permitir que o PHP reconheça suas classes, é necessário carregar o autoloader disponibilizado pelo Composer. Esse carregamento é realizado por meio do arquivo vendor/autoload.php.
+
+Dessa forma, as classes do CSVing poderão ser acessadas pelo projeto sem a necessidade de utilizar require_once individualmente para cada arquivo do framework.
+
+O CSVing utiliza uma estrutura orientada a objetos. Isso significa que o desenvolvedor poderá instanciar uma classe do framework e utilizar seus métodos, fornecendo como parâmetros os arquivos CSV e as configurações desejadas para o processamento.
+
+Entre as configurações disponíveis estão opções de delimitadores, tratamento de valores vazios, remoção de espaços e outras regras de transformação.
+
+## Finalização
+
+Com os procedimentos anteriores concluídos, o CSVing estará instalado e integrado ao ambiente PHP, estando pronto para ser utilizado.
+
+Para aprender a instanciar as classes, fornecer configurações e executar o processamento de um arquivo CSV, consulte a próxima página:
+
+[4 - Tutorial Prático: Meu Primeiro Projeto](https://github.com/gabriel0als/CSVing/wiki/Instala%C3%A7%C3%A3o-e-Setup/4---Tutorial-Pratico)
+
+Nela será apresentado um exemplo de utilização do CSVing, demonstrando seu funcionamento e as principais etapas de processamento de um arquivo.
+
 ## Inicializando o projeto PHP
 
 [[Voltar | Home]]
