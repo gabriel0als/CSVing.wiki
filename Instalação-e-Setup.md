@@ -75,13 +75,13 @@ Pronto! O Composer baixará o framework e disponibilizará suas classes dentro d
 
 Após a instalação, o framework estará disponível para ser utilizado no projeto.
 
-Para permitir que o PHP reconheça suas classes, é necessário carregar o autoloader disponibilizado pelo Composer. Esse carregamento é realizado por meio do arquivo vendor/autoload.php.
+Após a instalação, o framework estará disponível para ser utilizado no projeto.
 
-Dessa forma, as classes do CSVing poderão ser acessadas pelo projeto sem a necessidade de utilizar require_once individualmente para cada arquivo do framework.
+O Composer disponibiliza o arquivo vendor/autoload.php, responsável por carregar automaticamente as classes do CSVing, dispensando a inclusão manual de cada arquivo PHP por meio de require_once.
 
-O CSVing utiliza uma estrutura orientada a objetos. Isso significa que o desenvolvedor poderá instanciar uma classe do framework e utilizar seus métodos, fornecendo como parâmetros os arquivos CSV e as configurações desejadas para o processamento.
+O CSVing possui uma estrutura orientada a objetos, permitindo que o desenvolvedor utilize suas funcionalidades por meio da instanciação de classes e da chamada de seus métodos.
 
-Entre as configurações disponíveis estão opções de delimitadores, tratamento de valores vazios, remoção de espaços e outras regras de transformação.
+A utilização prática dessas funcionalidades, incluindo a configuração e a execução do processamento de arquivos CSV, será apresentada na próxima página.
 
 ## Finalização
 
