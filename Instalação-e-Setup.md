@@ -21,7 +21,7 @@ Git (opcional): ferramenta de controle de versão. Não é obrigatória para a i
 [Git – Download](https://git-scm.com/downloads)
 
 Após instalar os programas, abra o terminal e execute os seguintes comandos para verificar se estão funcionando corretamente:  
-php -v 
+php -v   
 composer -v
 
 
