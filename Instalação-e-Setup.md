@@ -41,8 +41,8 @@ Se os comandos retornarem as versões instaladas, o ambiente está preparado. Ca
 
 ## Inicializando o projeto PHP
 
-Primeiramente, entre na pasta do projeto que utilizará o CSVing.
-Abra o terminal e execute:  
+Primeiramente, entre na pasta do projeto que utilizará o CSVing. Depois, abra o terminal e execute:
+
 ```composer init
 ```  
 Esse comando criará o arquivo composer.json, responsável por armazenar as configurações e dependências do projeto.
@@ -65,8 +65,6 @@ Após salvar o arquivo, execute o comando:
 ```composer require gabriel0als/csving:dev-main```
 
 Pronto! O Composer baixará o framework e disponibilizará suas classes dentro da pasta ```vendor/```.
-
-O Composer também criará ou atualizará o arquivo **composer.lock**, que registra as versões das dependências instaladas.
 
 ## Preparando o projeto para utilizar o CSVing
 
