@@ -3,30 +3,23 @@
 Este guia apresenta os requisitos necessários e o passo a passo para instalar e começar a utilizar o CSVing em um projeto PHP.
 
 
-# Instalação e Setup
-
-> **Guia de Instalação Rápida (Quick Start)**  
-> Este guia apresenta os pré-requisitos e as etapas iniciais para preparar seu ambiente e começar a utilizar o **CSVing** em um projeto PHP.
-
 ---
 
-## 1. Pré-requisitos
+## Pré-requisitos
 
-Antes de começar, certifique-se de que seu ambiente possui as seguintes ferramentas:
+Antes de instalar o CSVing, certifique-se de que seu ambiente possui os seguintes programas:
 
 | Ferramenta | Descrição | Instalação |
 |:---|:---|:---:|
-| **PHP** | Linguagem necessária para executar o framework. Utilize uma versão compatível com o CSVing. | [Download](https://www.php.net/downloads.php) |
-| **Composer** | Gerenciador de dependências do PHP, utilizado para instalar pacotes e carregar classes automaticamente. | [Download](https://getcomposer.org/download/) |
-| **Git** *(opcional)* | Ferramenta de controle de versão. Não é obrigatória para a instalação convencional via Composer. | [Download](https://git-scm.com/downloads) |
-
-> **Nota:** O Git é opcional, pois o Composer pode baixar pacotes diretamente de repositórios utilizando arquivos compactados.
+| **PHP** |  Linguagem necessária para executar o framework. Utilize uma versão compatível com os requisitos definidos pelo CSVing. | [Download](https://www.php.net/downloads) |
+| **Composer** | Gerenciador de dependências do PHP, responsável por instalar o framework e carregar suas classes automaticamente. | [Download](https://getcomposer.org/download/) |
+| **Git** *(opcional)* | Ferramenta de controle de versão. Não é obrigatória para a instalação convencional, pois o Composer consegue baixar o pacote diretamente do GitHub utilizando arquivos compactados. | [Download](https://git-scm.com/downloads) |
 
 ---
 
-## 2. Verificação do Ambiente
+## Verificação do Ambiente
 
-Após instalar as ferramentas, abra o **terminal** e execute os comandos abaixo para verificar se estão disponíveis.
+Após instalar as ferramentas, abra o **terminal** e execute os comandos abaixo para verificar se estão funcionando corretamente:
 
 ### Verificar o PHP
 
@@ -46,18 +39,12 @@ composer --version
 git --version
 ```
 
-> **Importante:** Caso algum comando não seja reconhecido, verifique se a ferramenta foi instalada corretamente e adicionada ao `PATH` do sistema operacional.
+Se os comandos retornarem as versões instaladas, o ambiente está preparado. Caso algum comando não seja reconhecido, é possível que a ferramenta não tenha sido instalada corretamente.
 
 ---
 
-## 3. Próximos Passos
+## Inicializando o projeto PHP
 
-Com os pré-requisitos configurados, o ambiente estará preparado para a instalação do **CSVing**.
-
-A instalação do framework deverá seguir as instruções correspondentes ao método de distribuição disponibilizado pelo projeto.
-
----
-
-**CSVing** — Framework para processamento de arquivos CSV em PHP.
+[[Voltar | Home]]
 
 
