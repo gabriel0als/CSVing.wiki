@@ -43,7 +43,8 @@ Se os comandos retornarem as versões instaladas, o ambiente está preparado. Ca
 
 Primeiramente, entre na pasta do projeto que utilizará o CSVing.
 Abra o terminal e execute:  
-```composer init```  
+```composer init
+```  
 Esse comando criará o arquivo composer.json, responsável por armazenar as configurações e dependências do projeto.
 
 ## Instalando o CSVing
