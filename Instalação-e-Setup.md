@@ -39,6 +39,27 @@ git --version
 
 Se os comandos retornarem as versões instaladas, o ambiente está preparado. Caso algum comando não seja reconhecido, é possível que a ferramenta não tenha sido instalada corretamente.
 
+## Inicializando o projeto PHP
+
+Primeiramente, entre na pasta do projeto que utilizará o CSVing.
+Abra o terminal e execute:  
+composer init
+Esse comando criará o arquivo composer.json, responsável por armazenar as configurações e dependências do projeto.
+
+## Instalando o CSVing
+
+Abra o arquivo composer.json criado anteriormente e adicione a seguinte configuração:
+{
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/gabriel0als/CSVing"
+        }
+    ]
+}
+
+Após salvar o arquivo, execute o comando:  
+composer require gabriel0als/csving:dev-main
 
 ## Inicializando o projeto PHP
 
