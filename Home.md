@@ -9,3 +9,5 @@ Nesta seção estão todas as páginas do projeto para você conhecer a document
 Vale ressaltar que, fora da Home, você terá de utilizar a Side Bar, seção ao lado, que também contém o sumário.
 
 - [[Visão geral]]
+- [[Arquitetura]]
+- [[Instalação e Setup]]
