@@ -91,8 +91,6 @@ Para aprender a instanciar as classes, fornecer configurações e executar o pro
 
 Nela será apresentado um exemplo de utilização do CSVing, demonstrando seu funcionamento e as principais etapas de processamento de um arquivo.
 
-## Inicializando o projeto PHP
-
 [[Voltar | Home]]
 
 
