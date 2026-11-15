@@ -61,6 +61,10 @@ Abra o arquivo composer.json criado anteriormente e adicione a seguinte configur
 Após salvar o arquivo, execute o comando:  
 composer require gabriel0als/csving:dev-main
 
+Pronto! O Composer baixará o framework e disponibilizará suas classes dentro da pasta vendor/.
+
+O Composer também criará ou atualizará o arquivo composer.lock, que registra as versões das dependências instaladas.
+
 ## Preparando o projeto para utilizar o CSVing
 
 Após a instalação, o framework estará disponível para ser utilizado no projeto.
