@@ -1,6 +1,6 @@
 # Hello World, CSVing user!
 
-Seja bem vindo à Wiki do CSVing, um Framework para Importação, Transformação e Validação de arquivos CSV.
+Seja bem-vindo à Wiki do CSVing, um Framework para Importação, Transformação e Validação de arquivos CSV.
 
 ## Sumário
 
