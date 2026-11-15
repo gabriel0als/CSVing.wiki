@@ -87,7 +87,7 @@ Com os procedimentos anteriores concluídos, o CSVing estará instalado e integr
 
 Para aprender a instanciar as classes, fornecer configurações e executar o processamento de um arquivo CSV, consulte a página:
 
-[Tutorial Prático](https://github.com/gabriel0als/CSVing/wiki/Instala%C3%A7%C3%A3o-e-Setup/Tutorial-Pratico)
+[[Tutorial Prático]]
 
 Nela será apresentado um exemplo de utilização do CSVing, demonstrando seu funcionamento e as principais etapas de processamento de um arquivo.
 
