@@ -20,3 +20,14 @@ O autoload.php permite que as classes do CSVing sejam carregadas automaticamente
 O CSVing utiliza a classe CSVConfig para definir as configurações que serão utilizadas durante o processamento do arquivo.
 
 Seu construtor __construct() recebe os seguintes parâmetros, nesta ordem:
+
+| Parâmetro | Tipo | Descrição |
+|:---|:---|:---:|
+| $delimiter |  string | Caractere utilizado para separar os campos do CSV. |
+| $enclosure| string | Caractere utilizado para delimitar os dados, geralmente aspas duplas. |
+| $encoding | string | Codificação utilizada no arquivo, como UTF-8. |
+| $remove_whitespace | bool | Define se os espaços necessários devem ser removidos. |
+| $required_columns | array | Lista de colunas obrigatórios no arquivo. |
+| $column_types | array | Define o tipo de dado esperado para cada coluna. |
+
+Para criar o objeto de configuração, utilize:
