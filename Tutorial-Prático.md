@@ -31,3 +31,16 @@ Seu construtor __construct() recebe os seguintes parâmetros, nesta ordem:
 | $column_types | array | Define o tipo de dado esperado para cada coluna. |
 
 Para criar o objeto de configuração, utilize:
+```bash
+$config = new CSVConfig(
+    ';',
+    '"',
+    'UTF-8',
+    true,
+    ['Nome', 'Idade'],
+    [
+        'Nome' => 'string',
+        'Idade' => 'integer'
+    ]
+);
+```
