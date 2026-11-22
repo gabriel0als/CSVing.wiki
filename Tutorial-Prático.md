@@ -44,3 +44,9 @@ $config = new CSVConfig(
     ]
 );
 ```
+
+Neste exemplo, o arquivo CSV utiliza ; como delimitador, aspas duplas para delimitar campos e codificação UTF-8.
+
+Também foi definido que os espaços desnecessários devem ser removidos, as colunas Nome e Idade são obrigatórias e seus dados devem seguir os tipos especificados.
+
+**Atenção:** os parâmetros devem ser informados na ordem apresentada, pois o construtor utiliza argumentos posicionais.
