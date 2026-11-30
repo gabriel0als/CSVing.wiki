@@ -93,7 +93,7 @@ $config = new CSVConfig(
     ['Nome', 'Idade'],
     [
         'Nome' => 'string',
-        'Idade' => 'integer'
+        'Idade' => 'int'
     ]
 );
 
