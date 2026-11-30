@@ -12,3 +12,4 @@ Vale ressaltar que, fora da Home, você terá de utilizar a Side Bar, seção ao
 - [[Arquitetura]]
 - [[Instalação e Setup]]
 - [[Tutorial Prático]]
+- [[Análise Crítica]]
